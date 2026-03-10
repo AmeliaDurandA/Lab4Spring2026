@@ -1,0 +1,12 @@
+Enter words separated by a space ending with the word quit: smooth quit
+smooth does not work
+Enter yes to process another line? yes
+Enter words separated by a space ending with the word quit: jazz quit
+jazz does not work
+Enter yes to process another line? yes
+Enter words separated by a space ending with the word quit: java quit
+java works
+Enter yes to process another line? yes
+Enter words separated by a space ending with the word quit: chips quit
+chips does not work
+Enter yes to process another line? no

@@ -1,0 +1,10 @@
+100 V
+Invalid unit. Please enter C or F: F
+100.0 F converts to 37.8 C
+Do you want to compute another temperature? (yes/no): yes
+Enter a temperature followed by a space and unit (example: 100 F): 212 F
+212.0 F converts to 100.0 C
+Do you want to compute another temperature? (yes/no): yes
+Enter a temperature followed by a space and unit (example: 100 F): 0 C
+0.0 C converts to 32.0 F
+Do you want to compute another temperature? (yes/no): 
